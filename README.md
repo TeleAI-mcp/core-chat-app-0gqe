@@ -1,2 +1,3 @@
-# core-chat-app-0gqe
-Automated issue comment bot repository
+# Core Chat App 0Gqe
+
+Automated issue comment bot repository.
